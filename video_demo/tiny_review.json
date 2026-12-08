@@ -1,0 +1,114 @@
+{
+  "model": "yolox_tiny.onnx",
+  "bytes": 20219662,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "median_ms": 90.1,
+  "rows": [
+    {
+      "frame": 37,
+      "threshold": 0.3,
+      "target_iou": 0.983,
+      "target_hit": true,
+      "other_vehicle_predictions": 1
+    },
+    {
+      "frame": 37,
+      "threshold": 0.5,
+      "target_iou": 0.983,
+      "target_hit": true,
+      "other_vehicle_predictions": 1
+    },
+    {
+      "frame": 37,
+      "threshold": 0.75,
+      "target_iou": 0.983,
+      "target_hit": true,
+      "other_vehicle_predictions": 0
+    },
+    {
+      "frame": 85,
+      "threshold": 0.3,
+      "target_iou": 0.958,
+      "target_hit": true,
+      "other_vehicle_predictions": 1
+    },
+    {
+      "frame": 85,
+      "threshold": 0.5,
+      "target_iou": 0.958,
+      "target_hit": true,
+      "other_vehicle_predictions": 0
+    },
+    {
+      "frame": 85,
+      "threshold": 0.75,
+      "target_iou": 0.958,
+      "target_hit": true,
+      "other_vehicle_predictions": 0
+    },
+    {
+      "frame": 133,
+      "threshold": 0.3,
+      "target_iou": 0.959,
+      "target_hit": true,
+      "other_vehicle_predictions": 1
+    },
+    {
+      "frame": 133,
+      "threshold": 0.5,
+      "target_iou": 0.959,
+      "target_hit": true,
+      "other_vehicle_predictions": 1
+    },
+    {
+      "frame": 133,
+      "threshold": 0.75,
+      "target_iou": 0.959,
+      "target_hit": true,
+      "other_vehicle_predictions": 1
+    },
+    {
+      "frame": 157,
+      "threshold": 0.3,
+      "target_iou": 0.976,
+      "target_hit": true,
+      "other_vehicle_predictions": 1
+    },
+    {
+      "frame": 157,
+      "threshold": 0.5,
+      "target_iou": 0.976,
+      "target_hit": true,
+      "other_vehicle_predictions": 1
+    },
+    {
+      "frame": 157,
+      "threshold": 0.75,
+      "target_iou": 0.976,
+      "target_hit": true,
+      "other_vehicle_predictions": 1
+    },
+    {
+      "frame": 181,
+      "threshold": 0.3,
+      "target_iou": 0.992,
+      "target_hit": true,
+      "other_vehicle_predictions": 1
+    },
+    {
+      "frame": 181,
+      "threshold": 0.5,
+      "target_iou": 0.992,
+      "target_hit": true,
+      "other_vehicle_predictions": 1
+    },
+    {
+      "frame": 181,
+      "threshold": 0.75,
+      "target_iou": 0.992,
+      "target_hit": true,
+      "other_vehicle_predictions": 0
+    }
+  ],
+  "process_peak_rss_platform_units": 155008
+}

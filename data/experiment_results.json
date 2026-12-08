@@ -1,0 +1,464 @@
+{
+  "policy": {
+    "dwell_seconds": 300,
+    "night_start_hour": 22,
+    "night_end_hour": 6,
+    "utc_offset_minutes": 330,
+    "restricted_zone": "Z03",
+    "exempt_verified_guards": true,
+    "low_battery": 15,
+    "battery_recovered": 20
+  },
+  "max_gap_seconds": 60,
+  "experiment_a": {
+    "sustained": {
+      "frame_ids": [
+        "F001",
+        "F002",
+        "F003",
+        "F004",
+        "F005",
+        "F006",
+        "F007",
+        "F008",
+        "F009",
+        "F010",
+        "F011",
+        "F012",
+        "F013",
+        "F014",
+        "F015",
+        "F016",
+        "F017",
+        "F018",
+        "F019"
+      ],
+      "input_sha256": "845e90213a0f30c34d47f6de1bda9d9de8a0fc380a910799110fc99747d02c35",
+      "expected_alert_frames": [
+        "F011"
+      ],
+      "single_frame": [
+        {
+          "subject": "PER-001",
+          "frame_id": "F001",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        },
+        {
+          "subject": "PER-001",
+          "frame_id": "F002",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        },
+        {
+          "subject": "PER-001",
+          "frame_id": "F003",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        },
+        {
+          "subject": "PER-001",
+          "frame_id": "F004",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        },
+        {
+          "subject": "PER-001",
+          "frame_id": "F005",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        },
+        {
+          "subject": "PER-001",
+          "frame_id": "F006",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        },
+        {
+          "subject": "PER-001",
+          "frame_id": "F007",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        },
+        {
+          "subject": "PER-001",
+          "frame_id": "F008",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        },
+        {
+          "subject": "PER-001",
+          "frame_id": "F009",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        },
+        {
+          "subject": "PER-001",
+          "frame_id": "F010",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        },
+        {
+          "subject": "PER-001",
+          "frame_id": "F011",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        },
+        {
+          "subject": "PER-001",
+          "frame_id": "F012",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        },
+        {
+          "subject": "PER-001",
+          "frame_id": "F013",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        },
+        {
+          "subject": "PER-001",
+          "frame_id": "F014",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        },
+        {
+          "subject": "PER-001",
+          "frame_id": "F015",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        },
+        {
+          "subject": "PER-001",
+          "frame_id": "F016",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        },
+        {
+          "subject": "PER-001",
+          "frame_id": "F017",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        },
+        {
+          "subject": "PER-001",
+          "frame_id": "F018",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        },
+        {
+          "subject": "PER-001",
+          "frame_id": "F019",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        }
+      ],
+      "temporal": [
+        {
+          "rule": "gate_loitering",
+          "subject": "PER-001",
+          "disposition": "alert",
+          "severity": "HIGH",
+          "frame_id": "F011",
+          "timestamp": "2026-12-06T18:36:00.000000+00:00",
+          "reason": "Stationary at Z01 for 300 after-hours seconds.",
+          "recommendation": "Review the gate frames and verify with site security.",
+          "evidence": [
+            "F001",
+            "F011"
+          ],
+          "triage": {
+            "points": 40,
+            "factors": [
+              [
+                "gate_loitering",
+                20
+              ],
+              [
+                "after_hours",
+                20
+              ]
+            ],
+            "exempt": false
+          }
+        }
+      ]
+    },
+    "brief": {
+      "frame_ids": [
+        "F001",
+        "F002"
+      ],
+      "input_sha256": "ac55f3515fb31a3b44ce0f08e9204602ab8253a49fc690797c02ecd28e1bbdaa",
+      "expected_alert_frames": [],
+      "single_frame": [
+        {
+          "subject": "PER-001",
+          "frame_id": "F001",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        }
+      ],
+      "temporal": []
+    },
+    "gap": {
+      "frame_ids": [
+        "F001",
+        "F019"
+      ],
+      "input_sha256": "c4f6bc04415f8e46736c22ceff842ff8894cb1f41e1c1627b8e034ea90bdf740",
+      "expected_alert_frames": [],
+      "single_frame": [
+        {
+          "subject": "PER-001",
+          "frame_id": "F001",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        },
+        {
+          "subject": "PER-001",
+          "frame_id": "F019",
+          "disposition": "alert",
+          "rule": "gate_loitering"
+        }
+      ],
+      "temporal": []
+    }
+  },
+  "experiment_b": {
+    "exemption_off": {
+      "input_sha256": "da792ebee2cd3ecf8d851ad771b42f906e245240c1ea796fbd5b47c7b853f9f0",
+      "policy": {
+        "dwell_seconds": 300,
+        "night_start_hour": 22,
+        "night_end_hour": 6,
+        "utc_offset_minutes": 330,
+        "restricted_zone": "Z03",
+        "exempt_verified_guards": false,
+        "low_battery": 15,
+        "battery_recovered": 20
+      },
+      "decisions": [
+        {
+          "rule": "gate_loitering",
+          "subject": "PER-001",
+          "disposition": "alert",
+          "severity": "HIGH",
+          "frame_id": "F011",
+          "timestamp": "2026-12-06T18:36:00.000000+00:00",
+          "reason": "Stationary at Z01 for 300 after-hours seconds.",
+          "recommendation": "Review the gate frames and verify with site security.",
+          "evidence": [
+            "F001",
+            "F011"
+          ],
+          "triage": {
+            "points": 40,
+            "factors": [
+              [
+                "gate_loitering",
+                20
+              ],
+              [
+                "after_hours",
+                20
+              ]
+            ],
+            "exempt": false
+          }
+        },
+        {
+          "rule": "gate_loitering",
+          "subject": "PER-002",
+          "disposition": "alert",
+          "severity": "HIGH",
+          "frame_id": "F011",
+          "timestamp": "2026-12-06T18:36:00.000000+00:00",
+          "reason": "Stationary at Z01 for 300 after-hours seconds.",
+          "recommendation": "Review the gate frames and verify with site security.",
+          "evidence": [
+            "F001",
+            "F011"
+          ],
+          "triage": {
+            "points": 40,
+            "factors": [
+              [
+                "gate_loitering",
+                20
+              ],
+              [
+                "after_hours",
+                20
+              ]
+            ],
+            "exempt": false
+          }
+        },
+        {
+          "rule": "restricted_entry",
+          "subject": "VEH-002",
+          "disposition": "alert",
+          "severity": "CRITICAL",
+          "frame_id": "F025",
+          "timestamp": "2026-12-07T06:35:00.000000+00:00",
+          "reason": "Explicit entry into restricted zone Z03.",
+          "recommendation": "Review the crossing frame and verify access authorization.",
+          "evidence": [
+            "F025"
+          ],
+          "triage": {
+            "points": 40,
+            "factors": [
+              [
+                "restricted_entry",
+                40
+              ]
+            ],
+            "exempt": false
+          }
+        },
+        {
+          "rule": "low_battery",
+          "subject": "DRONE-001",
+          "disposition": "alert",
+          "severity": "WARNING",
+          "frame_id": "F026",
+          "timestamp": "2026-12-07T11:00:00.000000+00:00",
+          "reason": "Battery is 15% (warning threshold 15%).",
+          "recommendation": "Ask the operator to review return-to-dock status.",
+          "evidence": [
+            "F026"
+          ],
+          "triage": {
+            "points": 30,
+            "factors": [
+              [
+                "low_battery",
+                30
+              ]
+            ],
+            "exempt": false
+          }
+        }
+      ]
+    },
+    "exemption_on": {
+      "input_sha256": "da792ebee2cd3ecf8d851ad771b42f906e245240c1ea796fbd5b47c7b853f9f0",
+      "policy": {
+        "dwell_seconds": 300,
+        "night_start_hour": 22,
+        "night_end_hour": 6,
+        "utc_offset_minutes": 330,
+        "restricted_zone": "Z03",
+        "exempt_verified_guards": true,
+        "low_battery": 15,
+        "battery_recovered": 20
+      },
+      "decisions": [
+        {
+          "rule": "gate_loitering",
+          "subject": "PER-001",
+          "disposition": "alert",
+          "severity": "HIGH",
+          "frame_id": "F011",
+          "timestamp": "2026-12-06T18:36:00.000000+00:00",
+          "reason": "Stationary at Z01 for 300 after-hours seconds.",
+          "recommendation": "Review the gate frames and verify with site security.",
+          "evidence": [
+            "F001",
+            "F011"
+          ],
+          "triage": {
+            "points": 40,
+            "factors": [
+              [
+                "gate_loitering",
+                20
+              ],
+              [
+                "after_hours",
+                20
+              ]
+            ],
+            "exempt": false
+          }
+        },
+        {
+          "rule": "gate_loitering",
+          "subject": "PER-002",
+          "disposition": "suppressed",
+          "severity": "INFO",
+          "frame_id": "F011",
+          "timestamp": "2026-12-06T18:36:00.000000+00:00",
+          "reason": "Stationary at Z01 for 300 after-hours seconds. Current frame verifies an on-duty security guard.",
+          "recommendation": "Retain the verification record.",
+          "evidence": [
+            "F001",
+            "F011"
+          ],
+          "triage": {
+            "points": 0,
+            "factors": [
+              [
+                "gate_loitering",
+                20
+              ],
+              [
+                "after_hours",
+                20
+              ]
+            ],
+            "exempt": true
+          }
+        },
+        {
+          "rule": "restricted_entry",
+          "subject": "VEH-002",
+          "disposition": "alert",
+          "severity": "CRITICAL",
+          "frame_id": "F025",
+          "timestamp": "2026-12-07T06:35:00.000000+00:00",
+          "reason": "Explicit entry into restricted zone Z03.",
+          "recommendation": "Review the crossing frame and verify access authorization.",
+          "evidence": [
+            "F025"
+          ],
+          "triage": {
+            "points": 40,
+            "factors": [
+              [
+                "restricted_entry",
+                40
+              ]
+            ],
+            "exempt": false
+          }
+        },
+        {
+          "rule": "low_battery",
+          "subject": "DRONE-001",
+          "disposition": "alert",
+          "severity": "WARNING",
+          "frame_id": "F026",
+          "timestamp": "2026-12-07T11:00:00.000000+00:00",
+          "reason": "Battery is 15% (warning threshold 15%).",
+          "recommendation": "Ask the operator to review return-to-dock status.",
+          "evidence": [
+            "F026"
+          ],
+          "triage": {
+            "points": 30,
+            "factors": [
+              [
+                "low_battery",
+                30
+              ]
+            ],
+            "exempt": false
+          }
+        }
+      ]
+    }
+  }
+}

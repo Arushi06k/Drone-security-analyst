@@ -1,0 +1,4022 @@
+{
+  "presence_watch": false,
+  "association": "bytetrack",
+  "polygons": {},
+  "forbidden_direction": null,
+  "source": "ed83f1867822",
+  "gate": {
+    "a": [
+      0.38,
+      0.565
+    ],
+    "b": [
+      0.79,
+      0.755
+    ],
+    "inside_sign": -1,
+    "deadband": 0.009
+  },
+  "mode": "warehouse",
+  "hz": 6,
+  "confidence": 0.3,
+  "clock": null,
+  "dwell": 300,
+  "proximity": 0.07,
+  "inference_seconds": 4.685938513999645,
+  "samples": [
+    {
+      "frame": "ed83f1867822-F0001",
+      "number": 1,
+      "seconds": 0.0,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6887,
+          "box": [
+            152.01,
+            260.41,
+            298.35,
+            328.28
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.175921875,
+            0.45594444444444443
+          ],
+          "smooth": [
+            0.175921875,
+            0.4559444444444444
+          ],
+          "side": 1,
+          "along": -0.5112271635923386,
+          "distance": 0.01314036713244052,
+          "action": "observed",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0005",
+      "number": 5,
+      "seconds": 0.16666666666666666,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6878,
+          "box": [
+            151.83,
+            260.42,
+            298.13,
+            327.75
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.175765625,
+            0.4552083333333333
+          ],
+          "smooth": [
+            0.17582031250000002,
+            0.4554659722222222
+          ],
+          "side": 1,
+          "along": -0.5122258100718249,
+          "distance": 0.01374255151789149,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0009",
+      "number": 9,
+      "seconds": 0.3333333333333333,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6786,
+          "box": [
+            152.34,
+            260.28,
+            298.33,
+            327.95
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.17604296874999997,
+            0.4554861111111111
+          ],
+          "smooth": [
+            0.1759650390625,
+            0.4554790624999999
+          ],
+          "side": 1,
+          "along": -0.5114104882536185,
+          "distance": 0.01360713302786861,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6462,
+          "box": [
+            0.68,
+            338.72,
+            61.23,
+            429.87
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.02418359375,
+            0.5970416666666667
+          ],
+          "smooth": [
+            0.024183593749999996,
+            0.5970416666666667
+          ],
+          "side": -1,
+          "along": -0.6846072962577536,
+          "distance": -0.17867867055470607,
+          "action": "observed",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0013",
+      "number": 13,
+      "seconds": 0.5,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8695,
+          "box": [
+            0.06,
+            325.24,
+            85.8,
+            439.38
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.0335390625,
+            0.61025
+          ],
+          "smooth": [
+            0.0302646484375,
+            0.6056270833333333
+          ],
+          "side": -1,
+          "along": -0.6535332241674827,
+          "distance": -0.1867291216169795,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7309,
+          "box": [
+            150.4,
+            260.95,
+            298.59,
+            328.42
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.17538671875,
+            0.4561388888888889
+          ],
+          "smooth": [
+            0.175589130859375,
+            0.4559079496527778
+          ],
+          "side": 1,
+          "along": -0.5121207464427575,
+          "distance": 0.012738933286741794,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0017",
+      "number": 17,
+      "seconds": 0.6666666666666666,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8801,
+          "box": [
+            0.07,
+            325.43,
+            107.54,
+            451.97
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.04203515625,
+            0.6277361111111112
+          ],
+          "smooth": [
+            0.037915478515625003,
+            0.6199979513888889
+          ],
+          "side": -1,
+          "along": -0.6202043331360865,
+          "distance": -0.1990221795122865,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7233,
+          "box": [
+            152.46,
+            261.22,
+            298.39,
+            328.27
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.17611328125,
+            0.4559305555555555
+          ],
+          "smooth": [
+            0.17592982861328124,
+            0.45592264348958333
+          ],
+          "side": 1,
+          "along": -0.5108557743973773,
+          "distance": 0.013233447534370571,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0021",
+      "number": 21,
+      "seconds": 0.8333333333333334,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8606,
+          "box": [
+            0.72,
+            312.74,
+            131.16,
+            453.19
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.051515624999999995,
+            0.6294305555555556
+          ],
+          "smooth": [
+            0.04675557373046875,
+            0.6261291440972223
+          ],
+          "side": -1,
+          "along": -0.5995924985036455,
+          "distance": -0.1965733994366216,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7474,
+          "box": [
+            153.54,
+            261.13,
+            298.96,
+            327.4
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.1767578125,
+            0.4547222222222222
+          ],
+          "smooth": [
+            0.17646801813964844,
+            0.4551423696657986
+          ],
+          "side": 1,
+          "along": -0.5106859679372074,
+          "distance": 0.014600781446078105,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0025",
+      "number": 25,
+      "seconds": 1.0,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.866,
+          "box": [
+            0.0,
+            292.31,
+            158.72,
+            461.29
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.062,
+            0.6406805555555556
+          ],
+          "smooth": [
+            0.05666445080566407,
+            0.635587561545139
+          ],
+          "side": -1,
+          "along": -0.5680739199042332,
+          "distance": -0.20237237282921994,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7464,
+          "box": [
+            153.64,
+            261.38,
+            297.9,
+            328.05
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.17638281249999999,
+            0.455625
+          ],
+          "smooth": [
+            0.17641263447387695,
+            0.4554560793830295
+          ],
+          "side": 1,
+          "along": -0.5105989073212536,
+          "distance": 0.013624008713163323,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0029",
+      "number": 29,
+      "seconds": 1.1666666666666667,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8795,
+          "box": [
+            0.14,
+            286.88,
+            177.43,
+            470.43
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.06936328124999999,
+            0.653375
+          ],
+          "smooth": [
+            0.06491869059448242,
+            0.6471493965407986
+          ],
+          "side": -1,
+          "along": -0.5414779857370223,
+          "distance": -0.21079420422593015,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7397,
+          "box": [
+            152.53,
+            261.57,
+            297.88,
+            326.91
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.17594140625,
+            0.4540416666666667
+          ],
+          "smooth": [
+            0.17610633612835694,
+            0.4545367111173937
+          ],
+          "side": 1,
+          "along": -0.5129584073008487,
+          "distance": 0.014874989721250986,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0033",
+      "number": 33,
+      "seconds": 1.3333333333333333,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9073,
+          "box": [
+            0.35,
+            280.72,
+            202.52,
+            471.72
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.07924609375,
+            0.6551666666666667
+          ],
+          "smooth": [
+            0.07423150264556885,
+            0.6523606221226128
+          ],
+          "side": -1,
+          "along": -0.5199678496367938,
+          "distance": -0.20826446504306598,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7534,
+          "box": [
+            152.36,
+            261.37,
+            297.81,
+            326.45
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.17584765625,
+            0.45340277777777777
+          ],
+          "smooth": [
+            0.17593819420742496,
+            0.45379965444664333
+          ],
+          "side": 1,
+          "along": -0.5137411026431057,
+          "distance": 0.015415242166587986,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0037",
+      "number": 37,
+      "seconds": 1.5,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9185,
+          "box": [
+            0.69,
+            279.75,
+            235.46,
+            475.99
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.09224609375000001,
+            0.6610972222222222
+          ],
+          "smooth": [
+            0.0859409868634491,
+            0.658039412187359
+          ],
+          "side": -1,
+          "along": -0.4883478420189899,
+          "distance": -0.20817932783506804,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7484,
+          "box": [
+            149.61,
+            261.25,
+            297.61,
+            325.06
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.1746953125,
+            0.4514722222222222
+          ],
+          "smooth": [
+            0.17513032109759874,
+            0.45228682350076965
+          ],
+          "side": 1,
+          "along": -0.5178511246463161,
+          "distance": 0.016682340078445986,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0041",
+      "number": 41,
+      "seconds": 1.6666666666666667,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9272,
+          "box": [
+            0.39,
+            280.08,
+            260.71,
+            481.18
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.10199218749999998,
+            0.6683055555555556
+          ],
+          "smooth": [
+            0.09637426727720719,
+            0.6647124053766867
+          ],
+          "side": -1,
+          "along": -0.4620722212019805,
+          "distance": -0.21062167267502013,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7556,
+          "box": [
+            151.89,
+            261.43,
+            297.05,
+            328.48
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.1753671875,
+            0.45622222222222225
+          ],
+          "smooth": [
+            0.17528428425915957,
+            0.45484483266971387
+          ],
+          "side": 1,
+          "along": -0.5120824236179126,
+          "distance": 0.01265511194037471,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0045",
+      "number": 45,
+      "seconds": 1.8333333333333333,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9264,
+          "box": [
+            0.51,
+            281.73,
+            288.14,
+            484.71
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.11275390625,
+            0.6732083333333333
+          ],
+          "smooth": [
+            0.1070210326095225,
+            0.670234758548507
+          ],
+          "side": -1,
+          "along": -0.43590262049053213,
+          "distance": -0.21054513178935497,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7647,
+          "box": [
+            153.1,
+            261.32,
+            297.41,
+            330.89
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.17598046875,
+            0.4595694444444444
+          ],
+          "smooth": [
+            0.17573680417820586,
+            0.45791583032328875
+          ],
+          "side": 1,
+          "along": -0.5077365982764718,
+          "distance": 0.009876002571223376,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0049",
+      "number": 49,
+      "seconds": 2.0,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9319,
+          "box": [
+            0.23,
+            281.98,
+            315.88,
+            488.4
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.12348046875,
+            0.6783333333333333
+          ],
+          "smooth": [
+            0.11771966610083288,
+            0.6754988321586441
+          ],
+          "side": -1,
+          "along": -0.4095968387814233,
+          "distance": -0.2106849973154003,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7653,
+          "box": [
+            158.0,
+            260.76,
+            296.34,
+            329.62
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.1774765625,
+            0.4578055555555556
+          ],
+          "smooth": [
+            0.17686764708737204,
+            0.4578441517242622
+          ],
+          "side": 1,
+          "along": -0.5063739168435084,
+          "distance": 0.012105446762204037,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0053",
+      "number": 53,
+      "seconds": 2.1666666666666665,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9308,
+          "box": [
+            0.15,
+            280.81,
+            354.0,
+            493.64
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.13833984375,
+            0.6856111111111111
+          ],
+          "smooth": [
+            0.1311227815727915,
+            0.6820718134777476
+          ],
+          "side": -1,
+          "along": -0.37298997527614525,
+          "distance": -0.21104041442333743,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7597,
+          "box": [
+            171.31,
+            260.52,
+            296.28,
+            327.49
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.18265234375,
+            0.45484722222222224
+          ],
+          "smooth": [
+            0.18062769991808023,
+            0.4558961475479362
+          ],
+          "side": 1,
+          "along": -0.498734411558657,
+          "distance": 0.01696578819952298,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0057",
+      "number": 57,
+      "seconds": 2.3333333333333335,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8966,
+          "box": [
+            0.0,
+            280.58,
+            386.57,
+            499.01
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.15100390625,
+            0.6930694444444444
+          ],
+          "smooth": [
+            0.14404551261297702,
+            0.6892202736061005
+          ],
+          "side": -1,
+          "along": -0.34062293826178036,
+          "distance": -0.212482694819026,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7789,
+          "box": [
+            172.87,
+            260.17,
+            295.83,
+            330.22
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.1830859375,
+            0.45863888888888893
+          ],
+          "smooth": [
+            0.1822255543463281,
+            0.45767892941955546
+          ],
+          "side": 1,
+          "along": -0.49433583122483393,
+          "distance": 0.013707878083677485,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0061",
+      "number": 61,
+      "seconds": 2.5,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9128,
+          "box": [
+            1.8,
+            280.73,
+            414.02,
+            503.12
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.1624296875,
+            0.6987777777777778
+          ],
+          "smooth": [
+            0.15599522628954196,
+            0.6954326513176907
+          ],
+          "side": -1,
+          "along": -0.31237047182772865,
+          "distance": -0.21285783064176692,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.5822,
+          "box": [
+            175.16,
+            260.18,
+            300.24,
+            325.63
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.185703125,
+            0.4522638888888889
+          ],
+          "smooth": [
+            0.18448597527121482,
+            0.4541591530746222
+          ],
+          "side": 1,
+          "along": -0.4950126339917292,
+          "distance": 0.02059240850722585,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0065",
+      "number": 65,
+      "seconds": 2.6666666666666665,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9073,
+          "box": [
+            0.07,
+            284.03,
+            446.17,
+            507.14
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.1743125,
+            0.7043611111111111
+          ],
+          "smooth": [
+            0.16790145420133967,
+            0.7012361501834139
+          ],
+          "side": -1,
+          "along": -0.28331666938731076,
+          "distance": -0.21292738881644205,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.5263,
+          "box": [
+            176.48,
+            259.35,
+            296.35,
+            311.91
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.18469921875,
+            0.43320833333333336
+          ],
+          "smooth": [
+            0.18462458353242517,
+            0.44054112024278447
+          ],
+          "side": 1,
+          "along": -0.5147587511222657,
+          "distance": 0.03745961273755998,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0069",
+      "number": 69,
+      "seconds": 2.8333333333333335,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9102,
+          "box": [
+            0.0,
+            282.74,
+            467.41,
+            511.14
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.18258203125,
+            0.7099166666666666
+          ],
+          "smooth": [
+            0.17744382928296887,
+            0.7068784858975282
+          ],
+          "side": -1,
+          "along": -0.26154358727146576,
+          "distance": -0.21449098781256176,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.3914,
+          "box": [
+            174.37,
+            260.68,
+            298.32,
+            303.85
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.18464453125,
+            0.4220138888888889
+          ],
+          "smooth": [
+            0.1846375495488488,
+            0.4284984198627524
+          ],
+          "side": 1,
+          "along": -0.5252845411293393,
+          "distance": 0.04759345695462096,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0073",
+      "number": 73,
+      "seconds": 3.0,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8957,
+          "box": [
+            0.0,
+            278.34,
+            495.68,
+            514.11
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.193625,
+            0.7140416666666667
+          ],
+          "smooth": [
+            0.1879615902490391,
+            0.7115345533974682
+          ],
+          "side": -1,
+          "along": -0.23553297420829242,
+          "distance": -0.21359050623974715,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.1654,
+          "box": [
+            172.26,
+            262.21,
+            295.55,
+            298.28
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.18273828125,
+            0.41427777777777774
+          ],
+          "smooth": [
+            0.18340302515459708,
+            0.41925500250751885
+          ],
+          "side": 1,
+          "along": -0.5363101219868864,
+          "distance": 0.05381100881343656,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0077",
+      "number": 77,
+      "seconds": 3.1666666666666665,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9216,
+          "box": [
+            1.47,
+            274.0,
+            515.75,
+            513.61
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.2020390625,
+            0.7133472222222222
+          ],
+          "smooth": [
+            0.19711194721216369,
+            0.7127127881335583
+          ],
+          "side": -1,
+          "along": -0.21928507420557172,
+          "distance": -0.20942264418927684,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.1655,
+          "box": [
+            171.76,
+            261.35,
+            298.15,
+            295.69
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.18355859375,
+            0.41068055555555555
+          ],
+          "smooth": [
+            0.18350414474160898,
+            0.41368161198874276
+          ],
+          "side": 1,
+          "along": -0.5380101420516378,
+          "distance": 0.057419716114267105,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0081",
+      "number": 81,
+      "seconds": 3.3333333333333335,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9189,
+          "box": [
+            4.24,
+            277.25,
+            538.02,
+            515.82
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.2118203125,
+            0.7164166666666667
+          ],
+          "smooth": [
+            0.2066723846492573,
+            0.7151203091800787
+          ],
+          "side": -1,
+          "along": -0.19678993735716604,
+          "distance": -0.2080949494085945,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.1809,
+          "box": [
+            170.82,
+            261.0,
+            299.47,
+            295.76
+          ],
+          "assigned": "T001",
+          "track": "T001",
+          "point": [
+            0.18370703125,
+            0.41077777777777774
+          ],
+          "smooth": [
+            0.18363602097206316,
+            0.4117941197516155
+          ],
+          "side": 1,
+          "along": -0.5376216425549569,
+          "distance": 0.05739391754243925,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0085",
+      "number": 85,
+      "seconds": 3.5,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9102,
+          "box": [
+            23.09,
+            279.58,
+            567.14,
+            516.59
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.23055859375,
+            0.7174861111111112
+          ],
+          "smooth": [
+            0.22219842056474004,
+            0.7166580804352498
+          ],
+          "side": -1,
+          "along": -0.15817147625557715,
+          "distance": -0.20118655098393212,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0089",
+      "number": 89,
+      "seconds": 3.6666666666666665,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9016,
+          "box": [
+            36.33,
+            280.2,
+            596.06,
+            517.75
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.24702734375,
+            0.7190972222222223
+          ],
+          "smooth": [
+            0.238337220635159,
+            0.7182435225967819
+          ],
+          "side": -1,
+          "along": -0.12360586111791261,
+          "distance": -0.19572386187906207,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0093",
+      "number": 93,
+      "seconds": 3.8333333333333335,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9123,
+          "box": [
+            46.64,
+            280.64,
+            611.07,
+            516.02
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.25691796875,
+            0.7166944444444444
+          ],
+          "smooth": [
+            0.25041470690980566,
+            0.7172366217977626
+          ],
+          "side": -1,
+          "along": -0.10598280297774508,
+          "distance": -0.18938517391157428,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0097",
+      "number": 97,
+      "seconds": 4.0,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9053,
+          "box": [
+            64.4,
+            280.82,
+            618.2,
+            517.86
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.266640625,
+            0.7192500000000001
+          ],
+          "smooth": [
+            0.260961553668432,
+            0.7185453176292169
+          ],
+          "side": -1,
+          "along": -0.08408346596474028,
+          "distance": -0.18761585867889105,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0101",
+      "number": 101,
+      "seconds": 4.166666666666667,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8953,
+          "box": [
+            73.92,
+            278.77,
+            649.8,
+            516.67
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.28270312499999994,
+            0.7175972222222222
+          ],
+          "smooth": [
+            0.27509357503395115,
+            0.7179290556146704
+          ],
+          "side": -1,
+          "along": -0.05337045312329963,
+          "distance": -0.17936262085302776,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.4416,
+          "box": [
+            160.46,
+            259.69,
+            293.47,
+            297.42
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17731640625000003,
+            0.41308333333333336
+          ],
+          "smooth": [
+            0.17731640625000003,
+            0.41308333333333336
+          ],
+          "side": 1,
+          "along": -0.5483077380223635,
+          "distance": 0.05261505387310834,
+          "action": "observed",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0105",
+      "number": 105,
+      "seconds": 4.333333333333333,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8973,
+          "box": [
+            101.76,
+            280.47,
+            677.33,
+            515.3
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.30433203125,
+            0.7156944444444444
+          ],
+          "smooth": [
+            0.2940985715743829,
+            0.7164765583540236
+          ],
+          "side": -1,
+          "along": -0.011713627537000676,
+          "distance": -0.16854209856608912,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.4902,
+          "box": [
+            162.88,
+            259.67,
+            295.12,
+            299.1
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17890625,
+            0.4154166666666667
+          ],
+          "smooth": [
+            0.1783498046875,
+            0.4146000000000001
+          ],
+          "side": 1,
+          "along": -0.5429445192621611,
+          "distance": 0.05116646310448938,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0109",
+      "number": 109,
+      "seconds": 4.5,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8847,
+          "box": [
+            127.23,
+            282.64,
+            698.98,
+            515.9
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.32273828125000004,
+            0.7165277777777778
+          ],
+          "smooth": [
+            0.31271438286353404,
+            0.7165098509794638
+          ],
+          "side": -1,
+          "along": 0.026018477425454472,
+          "distance": -0.16155908022164608,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z01"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6056,
+          "box": [
+            157.82,
+            259.8,
+            296.25,
+            312.0
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17737109375,
+            0.43333333333333335
+          ],
+          "smooth": [
+            0.177713642578125,
+            0.4267766666666667
+          ],
+          "side": 1,
+          "along": -0.5293561127775056,
+          "distance": 0.034265008052435895,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0113",
+      "number": 113,
+      "seconds": 4.666666666666667,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9005,
+          "box": [
+            150.81,
+            280.32,
+            724.58,
+            516.5
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.34194921875000006,
+            0.7173611111111111
+          ],
+          "smooth": [
+            0.331717026189737,
+            0.7170631700650345
+          ],
+          "side": -1,
+          "along": 0.06536626248095567,
+          "distance": -0.15423772215597845,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z01"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6164,
+          "box": [
+            155.22,
+            259.89,
+            293.96,
+            318.65
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17546093749999997,
+            0.4425694444444444
+          ],
+          "smooth": [
+            0.17624938427734374,
+            0.4370419722222222
+          ],
+          "side": 1,
+          "along": -0.5245975572015453,
+          "distance": 0.02508184024674974,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0117",
+      "number": 117,
+      "seconds": 4.833333333333333,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9044,
+          "box": [
+            174.46,
+            280.18,
+            756.2,
+            516.78
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.3635390625,
+            0.71775
+          ],
+          "smooth": [
+            0.35240134979140797,
+            0.717509609522762
+          ],
+          "side": -1,
+          "along": 0.10907696192458383,
+          "distance": -0.14551287760065834,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z01"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6543,
+          "box": [
+            153.3,
+            260.65,
+            299.94,
+            325.32
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.177046875,
+            0.4518333333333333
+          ],
+          "smooth": [
+            0.1767677532470703,
+            0.44665635694444444
+          ],
+          "side": 1,
+          "along": -0.5127935745184459,
+          "distance": 0.017343440487572453,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0121",
+      "number": 121,
+      "seconds": 5.0,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9132,
+          "box": [
+            202.74,
+            278.54,
+            776.65,
+            515.01
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.38257421875,
+            0.7152916666666667
+          ],
+          "smooth": [
+            0.3720137146144928,
+            0.7160679466663
+          ],
+          "side": -1,
+          "along": 0.1450090418911198,
+          "distance": -0.13527886461755378,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z01"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6788,
+          "box": [
+            153.06,
+            261.11,
+            294.11,
+            326.56
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17467578125,
+            0.45355555555555555
+          ],
+          "smooth": [
+            0.1754079714489746,
+            0.45114083604166666
+          ],
+          "side": 1,
+          "along": -0.5159518811554575,
+          "distance": 0.014783897519011354,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0125",
+      "number": 125,
+      "seconds": 5.166666666666667,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.914,
+          "box": [
+            221.83,
+            279.14,
+            827.59,
+            511.72
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.40992968750000003,
+            0.7107222222222223
+          ],
+          "smooth": [
+            0.3966590969900725,
+            0.7125932257776495
+          ],
+          "side": -1,
+          "along": 0.1956826351480032,
+          "distance": -0.11963105111133787,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z01"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6694,
+          "box": [
+            154.56,
+            261.76,
+            291.15,
+            330.9
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17410546875,
+            0.4595833333333333
+          ],
+          "smooth": [
+            0.1745613446946411,
+            0.45662845928124995
+          ],
+          "side": 1,
+          "along": -0.5114883666952333,
+          "distance": 0.009075036636051621,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0129",
+      "number": 129,
+      "seconds": 5.333333333333333,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.922,
+          "box": [
+            254.07,
+            277.87,
+            841.07,
+            510.63
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.42778906250000004,
+            0.7092083333333333
+          ],
+          "smooth": [
+            0.4168935745715254,
+            0.710393045688844
+          ],
+          "side": -1,
+          "along": 0.23013270792523682,
+          "distance": -0.11074831276514699,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z01"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6565,
+          "box": [
+            153.31,
+            261.4,
+            299.71,
+            334.54
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.1769609375,
+            0.46463888888888893
+          ],
+          "smooth": [
+            0.17612108001812438,
+            0.4618352385262153
+          ],
+          "side": 1,
+          "along": -0.5010510613913374,
+          "distance": 0.005688690741173136,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0133",
+      "number": 133,
+      "seconds": 5.5,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9068,
+          "box": [
+            297.0,
+            279.98,
+            865.99,
+            509.81
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.45429296875,
+            0.7080694444444444
+          ],
+          "smooth": [
+            0.4412031807875339,
+            0.7088827048799843
+          ],
+          "side": -1,
+          "along": 0.28228849966672115,
+          "distance": -0.09857112753198881,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z01"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7735,
+          "box": [
+            153.37,
+            261.38,
+            297.54,
+            327.52
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17613671875,
+            0.45488888888888884
+          ],
+          "smooth": [
+            0.17613124519384354,
+            0.4573201112619531
+          ],
+          "side": 1,
+          "along": -0.5117779452674392,
+          "distance": 0.01418841730449705,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0137",
+      "number": 137,
+      "seconds": 5.666666666666667,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9114,
+          "box": [
+            330.93,
+            277.23,
+            904.44,
+            505.67
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.48256640625,
+            0.7023194444444445
+          ],
+          "smooth": [
+            0.4680892773381369,
+            0.7046165855968834
+          ],
+          "side": -1,
+          "along": 0.3337067630114812,
+          "distance": -0.08146621337828601,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z01"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7926,
+          "box": [
+            153.78,
+            261.15,
+            298.19,
+            326.94
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17655078125,
+            0.45408333333333334
+          ],
+          "smooth": [
+            0.17640394363034523,
+            0.45521620560835024
+          ],
+          "side": 1,
+          "along": -0.5116961133896505,
+          "distance": 0.015093403542310632,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0141",
+      "number": 141,
+      "seconds": 5.833333333333333,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9116,
+          "box": [
+            368.93,
+            276.38,
+            926.96,
+            502.02
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.50620703125,
+            0.6972499999999999
+          ],
+          "smooth": [
+            0.4928658173808479,
+            0.6998283049589091
+          ],
+          "side": -1,
+          "along": 0.37645633110920657,
+          "distance": -0.0669266915342622,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z01"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7748,
+          "box": [
+            153.55,
+            261.0,
+            298.51,
+            327.29
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.1765859375,
+            0.45456944444444447
+          ],
+          "smooth": [
+            0.17652223964562083,
+            0.4547958108518115
+          ],
+          "side": 1,
+          "along": -0.5111732183180976,
+          "distance": 0.014667131607726262,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0145",
+      "number": 145,
+      "seconds": 6.0,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9087,
+          "box": [
+            406.42,
+            273.98,
+            937.57,
+            501.21
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.52499609375,
+            0.696125
+          ],
+          "smooth": [
+            0.5137504970207968,
+            0.6974211567356182
+          ],
+          "side": -1,
+          "along": 0.41313490909647405,
+          "distance": -0.05800589885390088,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z01"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7725,
+          "box": [
+            153.44,
+            260.88,
+            298.1,
+            328.47
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.1763828125,
+            0.4562083333333334
+          ],
+          "smooth": [
+            0.1764316120009673,
+            0.45571395046480073
+          ],
+          "side": 1,
+          "along": -0.5100561387936662,
+          "distance": 0.013094744192685257,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0149",
+      "number": 149,
+      "seconds": 6.166666666666667,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9058,
+          "box": [
+            440.85,
+            272.2,
+            961.51,
+            498.73
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.5477968750000001,
+            0.6926805555555556
+          ],
+          "smooth": [
+            0.535880642707279,
+            0.6943397659685775
+          ],
+          "side": -1,
+          "along": 0.4557102071770597,
+          "distance": -0.04529387829919989,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z01"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7625,
+          "box": [
+            152.58,
+            260.64,
+            297.77,
+            328.7
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17591796875000001,
+            0.45652777777777775
+          ],
+          "smooth": [
+            0.17609774388783855,
+            0.4562429382182358
+          ],
+          "side": 1,
+          "along": -0.510692238171999,
+          "distance": 0.012609460186131299,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0153",
+      "number": 153,
+      "seconds": 6.333333333333333,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9053,
+          "box": [
+            472.5,
+            272.8,
+            989.15,
+            495.79
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.5709570312500001,
+            0.6885972222222223
+          ],
+          "smooth": [
+            0.5586802952600477,
+            0.6906071125334466
+          ],
+          "side": -1,
+          "along": 0.49841261035613255,
+          "distance": -0.03185108390274415,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z01"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7525,
+          "box": [
+            152.88,
+            260.7,
+            297.3,
+            328.67
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.1758515625,
+            0.45648611111111115
+          ],
+          "smooth": [
+            0.1759377259857435,
+            0.4564010005986048
+          ],
+          "side": 1,
+          "along": -0.5108643401757534,
+          "distance": 0.012619343555606627,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0157",
+      "number": 157,
+      "seconds": 6.5,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9066,
+          "box": [
+            521.09,
+            274.0,
+            1005.28,
+            493.79
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.59623828125,
+            0.6858194444444444
+          ],
+          "smooth": [
+            0.5830929861535167,
+            0.6874951282755952
+          ],
+          "side": -1,
+          "along": 0.5465885884277396,
+          "distance": -0.018700996682928305,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z01"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7624,
+          "box": [
+            153.94,
+            260.73,
+            297.98,
+            329.39
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17653125,
+            0.4574861111111111
+          ],
+          "smooth": [
+            0.17632351659501022,
+            0.4571063224317339
+          ],
+          "side": 1,
+          "along": -0.5085691791816301,
+          "distance": 0.011997815043699487,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0161",
+      "number": 161,
+      "seconds": 6.666666666666667,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.9039,
+          "box": [
+            548.38,
+            274.24,
+            1013.55,
+            488.7
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.6101289062499999,
+            0.67875
+          ],
+          "smooth": [
+            0.6006663342162308,
+            0.6818107948964583
+          ],
+          "side": -1,
+          "along": 0.5679008401689518,
+          "distance": -0.00644634850048056,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "Z01"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7419,
+          "box": [
+            152.64,
+            260.47,
+            297.83,
+            328.63
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17596484375,
+            0.45643055555555556
+          ],
+          "smooth": [
+            0.17609037924575358,
+            0.45666707396221795
+          ],
+          "side": 1,
+          "along": -0.5106885823062901,
+          "distance": 0.012717380049518523,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0165",
+      "number": 165,
+      "seconds": 6.833333333333333,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8891,
+          "box": [
+            581.98,
+            273.86,
+            999.08,
+            480.83
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.6176015625,
+            0.6678194444444444
+          ],
+          "smooth": [
+            0.6116742326006808,
+            0.6727164171026493
+          ],
+          "side": -1,
+          "along": 0.5727342559718139,
+          "distance": 0.00661302110544306,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z01"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7317,
+          "box": [
+            152.33,
+            260.51,
+            297.73,
+            328.53
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17580468750000003,
+            0.45629166666666665
+          ],
+          "smooth": [
+            0.17590467961101378,
+            0.4564230592201096
+          ],
+          "side": 1,
+          "along": -0.5111393803052562,
+          "distance": 0.012776055952458452,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0169",
+      "number": 169,
+      "seconds": 7.0,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8918,
+          "box": [
+            609.75,
+            272.01,
+            1046.56,
+            480.01
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.64699609375,
+            0.6666805555555555
+          ],
+          "smooth": [
+            0.6346334423477382,
+            0.6687931070970383
+          ],
+          "side": 1,
+          "along": 0.6306939470766676,
+          "distance": 0.020005601453679838,
+          "action": "entry",
+          "before": "ed83f1867822-F0157",
+          "zones": [],
+          "zone": "Z03"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7322,
+          "box": [
+            152.45,
+            260.29,
+            298.33,
+            328.58
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17608593749999998,
+            0.4563611111111111
+          ],
+          "smooth": [
+            0.17602249723885482,
+            0.45638279294926054
+          ],
+          "side": 1,
+          "along": -0.5105100612825116,
+          "distance": 0.012831302931294608,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0173",
+      "number": 173,
+      "seconds": 7.166666666666667,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.872,
+          "box": [
+            641.98,
+            273.47,
+            1074.89,
+            476.37
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.67065234375,
+            0.661625
+          ],
+          "smooth": [
+            0.6580457282592084,
+            0.6641338374839634
+          ],
+          "side": 1,
+          "along": 0.6734878106635652,
+          "distance": 0.03453909146482637,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z03"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7094,
+          "box": [
+            153.51,
+            260.76,
+            297.9,
+            329.39
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17633203125,
+            0.4574861111111111
+          ],
+          "smooth": [
+            0.1762236943460992,
+            0.4570999497544634
+          ],
+          "side": 1,
+          "along": -0.5089691776512678,
+          "distance": 0.011914051326308942,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0177",
+      "number": 177,
+      "seconds": 7.333333333333333,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8883,
+          "box": [
+            666.04,
+            271.48,
+            1114.72,
+            474.71
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.695609375,
+            0.6593194444444445
+          ],
+          "smooth": [
+            0.6824620986407228,
+            0.6610044820082761
+          ],
+          "side": 1,
+          "along": 0.7214521948797474,
+          "distance": 0.04712440510979041,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z03"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.711,
+          "box": [
+            153.44,
+            260.43,
+            298.4,
+            329.12
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.1765,
+            0.45711111111111113
+          ],
+          "smooth": [
+            0.17640329302113472,
+            0.4571072046362844
+          ],
+          "side": 1,
+          "along": -0.50898084666449,
+          "distance": 0.012324917114500119,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0181",
+      "number": 181,
+      "seconds": 7.5,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8168,
+          "box": [
+            699.99,
+            271.71,
+            1136.04,
+            468.76
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.71719921875,
+            0.6510555555555555
+          ],
+          "smooth": [
+            0.705041226711753,
+            0.6545376798140077
+          ],
+          "side": 1,
+          "along": 0.7571118278308303,
+          "distance": 0.06370000671886823,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z03"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7354,
+          "box": [
+            153.82,
+            260.61,
+            297.97,
+            327.84
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17648046875,
+            0.4553333333333333
+          ],
+          "smooth": [
+            0.17645345724489714,
+            0.4559541882893662
+          ],
+          "side": 1,
+          "along": -0.5106742139038524,
+          "distance": 0.013929701619182052,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0185",
+      "number": 185,
+      "seconds": 7.666666666666667,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8175,
+          "box": [
+            719.97,
+            270.62,
+            1139.13,
+            465.43
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.7262109375000001,
+            0.6464305555555556
+          ],
+          "smooth": [
+            0.7188015387241136,
+            0.6492680490460139
+          ],
+          "side": 1,
+          "along": 0.7709024972113397,
+          "distance": 0.07168539466663598,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "Z03"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7228,
+          "box": [
+            153.55,
+            260.57,
+            298.27,
+            328.32
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.1764921875,
+            0.456
+          ],
+          "smooth": [
+            0.176478631910714,
+            0.45598396590127815
+          ],
+          "side": 1,
+          "along": -0.5100303776934376,
+          "distance": 0.013329755158986392,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0189",
+      "number": 189,
+      "seconds": 7.833333333333333,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7987,
+          "box": [
+            740.86,
+            272.18,
+            1164.09,
+            461.33
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.7441210937499999,
+            0.6407361111111111
+          ],
+          "smooth": [
+            0.7352592494909398,
+            0.6437222893883271
+          ],
+          "side": 1,
+          "along": 0.8015646892684185,
+          "distance": 0.08438254694539153,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z03"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7107,
+          "box": [
+            152.89,
+            260.67,
+            298.42,
+            328.46
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17629296875,
+            0.4561944444444444
+          ],
+          "smooth": [
+            0.1763579508562499,
+            0.4561207769543362
+          ],
+          "side": 1,
+          "along": -0.5102494533205462,
+          "distance": 0.013069569934769877,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0193",
+      "number": 193,
+      "seconds": 8.0,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8076,
+          "box": [
+            761.25,
+            267.98,
+            1172.42,
+            457.49
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.7553398437500001,
+            0.6354027777777778
+          ],
+          "smooth": [
+            0.748311635759329,
+            0.63831460684147
+          ],
+          "side": 1,
+          "along": 0.8191276381747198,
+          "distance": 0.093938583834075,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "Z03"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6853,
+          "box": [
+            152.16,
+            260.1,
+            298.32,
+            328.23
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17596875,
+            0.45587500000000003
+          ],
+          "smooth": [
+            0.17610497029968747,
+            0.45596102193401766
+          ],
+          "side": 1,
+          "along": -0.5111976616062682,
+          "distance": 0.013223083923424002,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0197",
+      "number": 197,
+      "seconds": 8.166666666666666,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8032,
+          "box": [
+            772.5,
+            259.93,
+            1183.61,
+            456.92
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.76410546875,
+            0.6346111111111111
+          ],
+          "smooth": [
+            0.7585776272032652,
+            0.6359073346167368
+          ],
+          "side": 1,
+          "along": 0.8359909564084773,
+          "distance": 0.09834247496276512,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z03"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6991,
+          "box": [
+            152.45,
+            260.38,
+            298.51,
+            328.3
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17615625,
+            0.4559722222222222
+          ],
+          "smooth": [
+            0.17613830210489062,
+            0.45596830212135064
+          ],
+          "side": 1,
+          "along": -0.5107307310371095,
+          "distance": 0.013213709609908001,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0201",
+      "number": 201,
+      "seconds": 8.333333333333334,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8249,
+          "box": [
+            789.01,
+            262.72,
+            1186.03,
+            451.67
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.7715,
+            0.6273194444444444
+          ],
+          "smooth": [
+            0.7669771695211428,
+            0.6303252060047467
+          ],
+          "side": 1,
+          "along": 0.8440533518337141,
+          "distance": 0.10806739356717819,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "Z03"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6795,
+          "box": [
+            152.45,
+            260.38,
+            298.69,
+            328.66
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.1762265625,
+            0.4564722222222223
+          ],
+          "smooth": [
+            0.17619567136171171,
+            0.4562958501869172
+          ],
+          "side": 1,
+          "along": -0.5101243249401457,
+          "distance": 0.012789617971602444,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0205",
+      "number": 205,
+      "seconds": 8.5,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6786,
+          "box": [
+            153.25,
+            260.45,
+            298.28,
+            327.91
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17637890625,
+            0.4554305555555556
+          ],
+          "smooth": [
+            0.1763147740390991,
+            0.4557334086765322
+          ],
+          "side": 1,
+          "along": -0.5107876732710305,
+          "distance": 0.013798787794158093,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6593,
+          "box": [
+            804.78,
+            257.58,
+            1190.04,
+            451.64
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.7792265625,
+            0.6272777777777777
+          ],
+          "smooth": [
+            0.7749392749574,
+            0.6283443776572168
+          ],
+          "side": 1,
+          "along": 0.8595282487893132,
+          "distance": 0.11135391646987229,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z03"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0209",
+      "number": 209,
+      "seconds": 8.666666666666666,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6802,
+          "box": [
+            152.37,
+            260.38,
+            298.95,
+            328.08
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.176296875,
+            0.45566666666666666
+          ],
+          "smooth": [
+            0.17630313966368466,
+            0.4556900263701196
+          ],
+          "side": 1,
+          "along": -0.5107326865001631,
+          "distance": 0.013550070736271628,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6603,
+          "box": [
+            809.3,
+            258.69,
+            1199.04,
+            445.83
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.7845078125,
+            0.6192083333333334
+          ],
+          "smooth": [
+            0.78115882436009,
+            0.6224059488466926
+          ],
+          "side": 1,
+          "along": 0.8626238318233758,
+          "distance": 0.12089596872691694,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "Z03"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0213",
+      "number": 213,
+      "seconds": 8.833333333333334,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8545,
+          "box": [
+            824.66,
+            260.91,
+            1209.36,
+            446.31
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.7945390625,
+            0.619875
+          ],
+          "smooth": [
+            0.7898559791510315,
+            0.6207608320963425
+          ],
+          "side": 1,
+          "along": 0.8833852381243876,
+          "distance": 0.12450884452371679,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z03"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.687,
+          "box": [
+            151.42,
+            260.36,
+            298.54,
+            327.9
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.175765625,
+            0.45541666666666664
+          ],
+          "smooth": [
+            0.17595375513228964,
+            0.4555123425628752
+          ],
+          "side": 1,
+          "along": -0.5120319641691151,
+          "distance": 0.01355352847486364,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0217",
+      "number": 217,
+      "seconds": 9.0,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8506,
+          "box": [
+            837.99,
+            257.17,
+            1217.54,
+            444.25
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.8029414062499999,
+            0.6170138888888889
+          ],
+          "smooth": [
+            0.7983615067653609,
+            0.6183253190114977
+          ],
+          "side": 1,
+          "along": 0.8975936114171832,
+          "distance": 0.13063761894418335,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "Z03"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6732,
+          "box": [
+            152.71,
+            260.36,
+            298.59,
+            327.87
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17628906249999998,
+            0.45537500000000003
+          ],
+          "smooth": [
+            0.17617170492130135,
+            0.45542306989700637
+          ],
+          "side": 1,
+          "along": -0.5110197569784524,
+          "distance": 0.013811418144848257,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0221",
+      "number": 221,
+      "seconds": 9.166666666666666,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8624,
+          "box": [
+            850.42,
+            257.45,
+            1224.61,
+            442.62
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.81055859375,
+            0.61475
+          ],
+          "smooth": [
+            0.8062896133053763,
+            0.6160013616540242
+          ],
+          "side": 1,
+          "along": 0.9107812117409402,
+          "distance": 0.13589439971590145,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z03"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6615,
+          "box": [
+            152.73,
+            260.76,
+            298.73,
+            328.17
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.1763515625,
+            0.4557916666666667
+          ],
+          "smooth": [
+            0.17628861234745546,
+            0.4556626577972856
+          ],
+          "side": 1,
+          "along": -0.5105065754570681,
+          "distance": 0.013459650872091496,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0225",
+      "number": 225,
+      "seconds": 9.333333333333334,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8331,
+          "box": [
+            861.22,
+            257.56,
+            1231.75,
+            438.15
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.8175664062500001,
+            0.6085416666666666
+          ],
+          "smooth": [
+            0.8136195287193817,
+            0.6111525599122418
+          ],
+          "side": 1,
+          "along": 0.919075138242736,
+          "distance": 0.1444737983392821,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "Z03"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6351,
+          "box": [
+            151.15,
+            260.22,
+            298.49,
+            328.18
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.175640625,
+            0.4558055555555556
+          ],
+          "smooth": [
+            0.17586742057160942,
+            0.45575554134016105
+          ],
+          "side": 1,
+          "along": -0.5119210979159864,
+          "distance": 0.013148127834613575,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0229",
+      "number": 229,
+      "seconds": 9.5,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8205,
+          "box": [
+            874.6,
+            262.39,
+            1239.26,
+            436.33
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.8257265625000001,
+            0.6060138888888889
+          ],
+          "smooth": [
+            0.8214891006767836,
+            0.6078124237470623
+          ],
+          "side": 1,
+          "along": 0.9331073923305039,
+          "distance": 0.15019830548937055,
+          "action": "moving",
+          "before": null,
+          "zones": [],
+          "zone": "Z03"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6746,
+          "box": [
+            151.35,
+            260.14,
+            298.91,
+            327.88
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17588281249999999,
+            0.4553888888888889
+          ],
+          "smooth": [
+            0.17587742532506329,
+            0.45551721724683414
+          ],
+          "side": 1,
+          "along": -0.5118225170720426,
+          "distance": 0.013628004322202934,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0233",
+      "number": 233,
+      "seconds": 9.666666666666666,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.7568,
+          "box": [
+            884.47,
+            258.21,
+            1246.45,
+            434.47
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.832390625,
+            0.6034305555555556
+          ],
+          "smooth": [
+            0.8285750914868744,
+            0.6049642094225829
+          ],
+          "side": 1,
+          "along": 0.9440840441016433,
+          "distance": 0.1553441696909216,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "Z03"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6399,
+          "box": [
+            152.37,
+            260.28,
+            297.54,
+            327.86
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17574609375,
+            0.4553611111111111
+          ],
+          "smooth": [
+            0.17579205980127216,
+            0.4554157482586142
+          ],
+          "side": 1,
+          "along": -0.5121228719460768,
+          "distance": 0.013595722490515102,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    },
+    {
+      "frame": "ed83f1867822-F0237",
+      "number": 237,
+      "seconds": 9.833333333333334,
+      "size": [
+        1280,
+        720
+      ],
+      "objects": [
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.8001,
+          "box": [
+            889.49,
+            258.44,
+            1254.78,
+            436.6
+          ],
+          "assigned": "T002",
+          "track": "T002",
+          "point": [
+            0.83760546875,
+            0.6063888888888889
+          ],
+          "smooth": [
+            0.834444836707906,
+            0.6058902510756818
+          ],
+          "side": 1,
+          "along": 0.9573072040959297,
+          "distance": 0.1548526809645609,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "Z03"
+        },
+        {
+          "class_id": 2,
+          "label": "car",
+          "confidence": 0.6503,
+          "box": [
+            151.59,
+            260.0,
+            299.0,
+            327.98
+          ],
+          "assigned": "T003",
+          "track": "T003",
+          "point": [
+            0.17601171875000002,
+            0.4555277777777778
+          ],
+          "smooth": [
+            0.17593483811794527,
+            0.4554885674460706
+          ],
+          "side": 1,
+          "along": -0.5114344639310587,
+          "distance": 0.013556189012613526,
+          "action": "stationary",
+          "before": null,
+          "zones": [],
+          "zone": "scene"
+        }
+      ],
+      "near": []
+    }
+  ],
+  "events": [
+    {
+      "kind": "first_seen",
+      "frame_id": "ed83f1867822-F0001/scene",
+      "track_id": "ed83f1867822-T001",
+      "timestamp": "1970-01-01T00:00:00.000000+00:00",
+      "zone": "scene",
+      "entries": 0,
+      "exits": 0
+    },
+    {
+      "kind": "first_seen",
+      "frame_id": "ed83f1867822-F0009/scene",
+      "track_id": "ed83f1867822-T002",
+      "timestamp": "1970-01-01T00:00:00.333333+00:00",
+      "zone": "scene",
+      "entries": 0,
+      "exits": 0
+    },
+    {
+      "kind": "first_seen",
+      "frame_id": "ed83f1867822-F0101/scene",
+      "track_id": "ed83f1867822-T003",
+      "timestamp": "1970-01-01T00:00:04.166667+00:00",
+      "zone": "scene",
+      "entries": 0,
+      "exits": 0
+    },
+    {
+      "kind": "zone_changed",
+      "frame_id": "ed83f1867822-F0109/Z01",
+      "track_id": "ed83f1867822-T002",
+      "timestamp": "1970-01-01T00:00:04.500000+00:00",
+      "zone": "Z01",
+      "entries": 0,
+      "exits": 0
+    },
+    {
+      "kind": "zone_changed",
+      "frame_id": "ed83f1867822-F0169/Z03",
+      "track_id": "ed83f1867822-T002",
+      "timestamp": "1970-01-01T00:00:07.000000+00:00",
+      "zone": "Z03",
+      "entries": 1,
+      "exits": 0
+    },
+    {
+      "kind": "entry",
+      "frame_id": "ed83f1867822-F0169/Z03",
+      "track_id": "ed83f1867822-T002",
+      "timestamp": "1970-01-01T00:00:07.000000+00:00",
+      "zone": "Z03",
+      "entries": 1,
+      "exits": 0
+    }
+  ],
+  "decisions": [
+    {
+      "rule": "restricted_entry",
+      "subject": "ed83f1867822-T002",
+      "disposition": "alert",
+      "severity": "CRITICAL",
+      "frame_id": "ed83f1867822-F0169/Z03",
+      "timestamp": "1970-01-01T00:00:07.000000+00:00",
+      "reason": "Explicit entry into restricted zone Z03.",
+      "recommendation": "Review the crossing frame and verify access authorization.",
+      "evidence": [
+        "ed83f1867822-F0157",
+        "ed83f1867822-F0169"
+      ],
+      "triage": {
+        "points": 40,
+        "factors": [
+          [
+            "restricted_entry",
+            40
+          ]
+        ],
+        "exempt": false
+      }
+    }
+  ]
+}

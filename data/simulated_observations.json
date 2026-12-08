@@ -1,0 +1,813 @@
+[
+  {
+    "frame_id": "F001",
+    "timestamp": "2026-12-07T00:01:00+05:30",
+    "zone": "Z01",
+    "caption": "Two people stand near the main gate.",
+    "objects": [
+      {
+        "track_id": "PER-001",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": false
+        }
+      },
+      {
+        "track_id": "PER-002",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": true,
+          "role": "security_guard",
+          "on_duty": true
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 98,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F002",
+    "timestamp": "2026-12-07T00:01:30+05:30",
+    "zone": "Z01",
+    "caption": "Two people stand near the main gate.",
+    "objects": [
+      {
+        "track_id": "PER-001",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": false
+        }
+      },
+      {
+        "track_id": "PER-002",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": true,
+          "role": "security_guard",
+          "on_duty": true
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 98,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F003",
+    "timestamp": "2026-12-07T00:02:00+05:30",
+    "zone": "Z01",
+    "caption": "Two people stand near the main gate.",
+    "objects": [
+      {
+        "track_id": "PER-001",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": false
+        }
+      },
+      {
+        "track_id": "PER-002",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": true,
+          "role": "security_guard",
+          "on_duty": true
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 97,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F004",
+    "timestamp": "2026-12-07T00:02:30+05:30",
+    "zone": "Z01",
+    "caption": "Two people stand near the main gate.",
+    "objects": [
+      {
+        "track_id": "PER-001",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": false
+        }
+      },
+      {
+        "track_id": "PER-002",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": true,
+          "role": "security_guard",
+          "on_duty": true
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 97,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F005",
+    "timestamp": "2026-12-07T00:03:00+05:30",
+    "zone": "Z01",
+    "caption": "Two people stand near the main gate.",
+    "objects": [
+      {
+        "track_id": "PER-001",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": false
+        }
+      },
+      {
+        "track_id": "PER-002",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": true,
+          "role": "security_guard",
+          "on_duty": true
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 97,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F006",
+    "timestamp": "2026-12-07T00:03:30+05:30",
+    "zone": "Z01",
+    "caption": "Two people stand near the main gate.",
+    "objects": [
+      {
+        "track_id": "PER-001",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": false
+        }
+      },
+      {
+        "track_id": "PER-002",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": true,
+          "role": "security_guard",
+          "on_duty": true
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 97,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F007",
+    "timestamp": "2026-12-07T00:04:00+05:30",
+    "zone": "Z01",
+    "caption": "Two people stand near the main gate.",
+    "objects": [
+      {
+        "track_id": "PER-001",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": false
+        }
+      },
+      {
+        "track_id": "PER-002",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": true,
+          "role": "security_guard",
+          "on_duty": true
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 96,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F008",
+    "timestamp": "2026-12-07T00:04:30+05:30",
+    "zone": "Z01",
+    "caption": "Two people stand near the main gate.",
+    "objects": [
+      {
+        "track_id": "PER-001",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": false
+        }
+      },
+      {
+        "track_id": "PER-002",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": true,
+          "role": "security_guard",
+          "on_duty": true
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 96,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F009",
+    "timestamp": "2026-12-07T00:05:00+05:30",
+    "zone": "Z01",
+    "caption": "Two people stand near the main gate.",
+    "objects": [
+      {
+        "track_id": "PER-001",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": false
+        }
+      },
+      {
+        "track_id": "PER-002",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": true,
+          "role": "security_guard",
+          "on_duty": true
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 96,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F010",
+    "timestamp": "2026-12-07T00:05:30+05:30",
+    "zone": "Z01",
+    "caption": "Two people stand near the main gate.",
+    "objects": [
+      {
+        "track_id": "PER-001",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": false
+        }
+      },
+      {
+        "track_id": "PER-002",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": true,
+          "role": "security_guard",
+          "on_duty": true
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 96,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F011",
+    "timestamp": "2026-12-07T00:06:00+05:30",
+    "zone": "Z01",
+    "caption": "Two people stand near the main gate.",
+    "objects": [
+      {
+        "track_id": "PER-001",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": false
+        }
+      },
+      {
+        "track_id": "PER-002",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": true,
+          "role": "security_guard",
+          "on_duty": true
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 95,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F012",
+    "timestamp": "2026-12-07T00:06:30+05:30",
+    "zone": "Z01",
+    "caption": "Two people stand near the main gate.",
+    "objects": [
+      {
+        "track_id": "PER-001",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": false
+        }
+      },
+      {
+        "track_id": "PER-002",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": true,
+          "role": "security_guard",
+          "on_duty": true
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 95,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F013",
+    "timestamp": "2026-12-07T00:07:00+05:30",
+    "zone": "Z01",
+    "caption": "Two people stand near the main gate.",
+    "objects": [
+      {
+        "track_id": "PER-001",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": false
+        }
+      },
+      {
+        "track_id": "PER-002",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": true,
+          "role": "security_guard",
+          "on_duty": true
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 95,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F014",
+    "timestamp": "2026-12-07T00:07:30+05:30",
+    "zone": "Z01",
+    "caption": "Two people stand near the main gate.",
+    "objects": [
+      {
+        "track_id": "PER-001",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": false
+        }
+      },
+      {
+        "track_id": "PER-002",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": true,
+          "role": "security_guard",
+          "on_duty": true
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 95,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F015",
+    "timestamp": "2026-12-07T00:08:00+05:30",
+    "zone": "Z01",
+    "caption": "Two people stand near the main gate.",
+    "objects": [
+      {
+        "track_id": "PER-001",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": false
+        }
+      },
+      {
+        "track_id": "PER-002",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": true,
+          "role": "security_guard",
+          "on_duty": true
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 94,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F016",
+    "timestamp": "2026-12-07T00:08:30+05:30",
+    "zone": "Z01",
+    "caption": "Two people stand near the main gate.",
+    "objects": [
+      {
+        "track_id": "PER-001",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": false
+        }
+      },
+      {
+        "track_id": "PER-002",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": true,
+          "role": "security_guard",
+          "on_duty": true
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 94,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F017",
+    "timestamp": "2026-12-07T00:09:00+05:30",
+    "zone": "Z01",
+    "caption": "Two people stand near the main gate.",
+    "objects": [
+      {
+        "track_id": "PER-001",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": false
+        }
+      },
+      {
+        "track_id": "PER-002",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": true,
+          "role": "security_guard",
+          "on_duty": true
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 94,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F018",
+    "timestamp": "2026-12-07T00:09:30+05:30",
+    "zone": "Z01",
+    "caption": "Two people stand near the main gate.",
+    "objects": [
+      {
+        "track_id": "PER-001",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": false
+        }
+      },
+      {
+        "track_id": "PER-002",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": true,
+          "role": "security_guard",
+          "on_duty": true
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 94,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F019",
+    "timestamp": "2026-12-07T00:10:00+05:30",
+    "zone": "Z01",
+    "caption": "Two people stand near the main gate.",
+    "objects": [
+      {
+        "track_id": "PER-001",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": false
+        }
+      },
+      {
+        "track_id": "PER-002",
+        "action": "stationary",
+        "attributes": {
+          "type": "person",
+          "verified": true,
+          "role": "security_guard",
+          "on_duty": true
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 93,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F020",
+    "timestamp": "2026-12-07T09:15:00+05:30",
+    "zone": "Z01",
+    "caption": "Blue Ford F150 crosses the main gate inbound.",
+    "objects": [
+      {
+        "track_id": "VEH-001",
+        "action": "entry",
+        "attributes": {
+          "type": "vehicle",
+          "model": "Ford F150",
+          "color": "blue"
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 80,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F021",
+    "timestamp": "2026-12-07T09:19:00+05:30",
+    "zone": "Z02",
+    "caption": "Blue Ford F150 is parked in the parking area.",
+    "objects": [
+      {
+        "track_id": "VEH-001",
+        "action": "parked",
+        "attributes": {
+          "type": "vehicle",
+          "model": "Ford F150",
+          "color": "blue"
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 80,
+      "east_m": 45,
+      "north_m": 10,
+      "location": "Parking Area"
+    }
+  },
+  {
+    "frame_id": "F022",
+    "timestamp": "2026-12-07T09:25:00+05:30",
+    "zone": "Z01",
+    "caption": "Blue Ford F150 crosses the main gate outbound.",
+    "objects": [
+      {
+        "track_id": "VEH-001",
+        "action": "exit",
+        "attributes": {
+          "type": "vehicle",
+          "model": "Ford F150",
+          "color": "blue"
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 80,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F023",
+    "timestamp": "2026-12-07T12:00:00+05:30",
+    "zone": "Z01",
+    "caption": "Blue Ford F150 crosses the main gate inbound.",
+    "objects": [
+      {
+        "track_id": "VEH-001",
+        "action": "entry",
+        "attributes": {
+          "type": "vehicle",
+          "model": "Ford F150",
+          "color": "blue"
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 77,
+      "east_m": 0,
+      "north_m": 0,
+      "location": "Main Gate"
+    }
+  },
+  {
+    "frame_id": "F024",
+    "timestamp": "2026-12-07T12:04:00+05:30",
+    "zone": "Z04",
+    "caption": "White van moves through the loading bay.",
+    "objects": [
+      {
+        "track_id": "VEH-002",
+        "action": "moving",
+        "attributes": {
+          "type": "vehicle",
+          "model": "delivery van",
+          "color": "white"
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 72,
+      "east_m": 70,
+      "north_m": 30,
+      "location": "Loading Bay"
+    }
+  },
+  {
+    "frame_id": "F025",
+    "timestamp": "2026-12-07T12:05:00+05:30",
+    "zone": "Z03",
+    "caption": "White van crosses into the restricted warehouse.",
+    "objects": [
+      {
+        "track_id": "VEH-002",
+        "action": "entry",
+        "attributes": {
+          "type": "vehicle",
+          "model": "delivery van",
+          "color": "white"
+        }
+      }
+    ],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 71,
+      "east_m": 75,
+      "north_m": 45,
+      "location": "Warehouse"
+    }
+  },
+  {
+    "frame_id": "F026",
+    "timestamp": "2026-12-07T16:30:00+05:30",
+    "zone": "Z05",
+    "caption": "Perimeter view is clear.",
+    "objects": [],
+    "telemetry": {
+      "drone_id": "DRONE-001",
+      "altitude": 24,
+      "battery": 15,
+      "east_m": 95,
+      "north_m": 5,
+      "location": "Perimeter"
+    }
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "battery_recovered": 20,
+  "dwell_seconds": 300,
+  "exempt_verified_guards": true,
+  "low_battery": 15,
+  "night_end_hour": 6,
+  "night_start_hour": 22,
+  "restricted_zone": "Z03",
+  "utc_offset_minutes": 330
+}

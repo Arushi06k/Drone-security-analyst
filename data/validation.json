@@ -1,0 +1,36 @@
+{
+  "passed": 44,
+  "python": "3.12.16",
+  "examples": [
+    {
+      "Input": "Pixel inference \u00b7 generated MP4",
+      "Check": "SUV crossed the metal gate",
+      "Outcome": "One CRITICAL alert; frames 157 and 169."
+    },
+    {
+      "Input": "Simulated patrol",
+      "Check": "Five-minute after-hours loitering",
+      "Outcome": "HIGH at F011; F001 starts the evidence span."
+    },
+    {
+      "Input": "Simulated patrol",
+      "Check": "Verified on-duty guard",
+      "Outcome": "Suppression recorded at F011 with the same dwell."
+    },
+    {
+      "Input": "Simulated patrol",
+      "Check": "Repeated truck entry",
+      "Outcome": "Two entries separated by one observed exit."
+    },
+    {
+      "Input": "Controlled inputs",
+      "Check": "Sparse sightings and non-crossings",
+      "Outcome": "No dwell alert across a long gap; starting inside produces no entry."
+    },
+    {
+      "Input": "Stored video results",
+      "Check": "Event index and source retrieval",
+      "Outcome": "Car + T002 + restricted entry + 6\u20138 s returns one event at 7.00 s."
+    }
+  ]
+}

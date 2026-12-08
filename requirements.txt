@@ -1,0 +1,6 @@
+streamlit==1.45.1
+av==16.1.0
+onnxruntime==1.22.1
+supervision==0.25.1
+numpy==2.2.6
+opencv-python==5.1.0.95

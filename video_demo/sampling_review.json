@@ -1,0 +1,57 @@
+[
+  {
+    "hz": 3,
+    "wall_seconds": 6.5,
+    "samples": 30,
+    "track_ids": [
+      "T001",
+      "T002"
+    ],
+    "decisions": [
+      {
+        "rule": "restricted_entry",
+        "evidence": [
+          "ed83f1867822-F0153",
+          "ed83f1867822-F0169"
+        ]
+      }
+    ]
+  },
+  {
+    "hz": 6,
+    "wall_seconds": 9.07,
+    "samples": 60,
+    "track_ids": [
+      "T001",
+      "T002",
+      "T003"
+    ],
+    "decisions": [
+      {
+        "rule": "restricted_entry",
+        "evidence": [
+          "ed83f1867822-F0157",
+          "ed83f1867822-F0169"
+        ]
+      }
+    ]
+  },
+  {
+    "hz": 12,
+    "wall_seconds": 17.34,
+    "samples": 120,
+    "track_ids": [
+      "T001",
+      "T002"
+    ],
+    "decisions": [
+      {
+        "rule": "restricted_entry",
+        "evidence": [
+          "ed83f1867822-F0159",
+          "ed83f1867822-F0167"
+        ]
+      }
+    ]
+  }
+]
