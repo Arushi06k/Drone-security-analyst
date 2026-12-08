@@ -1,11 +1,10 @@
-from contextlib import closing
 from copy import deepcopy
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import sqlite3
 from tempfile import TemporaryDirectory
 import unittest
-
+from contextlib import closing
 from core.alert_engine import Policy
 from core.context_engine import ContextEngine
 from simulator.generator import generate_frames

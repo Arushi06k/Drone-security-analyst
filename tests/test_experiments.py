@@ -17,7 +17,9 @@ class ExperimentTests(unittest.TestCase):
                 self.assertEqual(len(row["single_frame"]), count)
                 self.assertEqual(row["single_frame"][0]["frame_id"], "F001")
 
-    def test_identity_is_only_policy_difference_and_other_subjects_are_unchanged(self):
+    def test_identity_is_only_policy_difference_and_other_subjects_are_unchanged(
+        self,
+    ):
         variants = self.report["experiment_b"]
         off, on = variants["exemption_off"], variants["exemption_on"]
         self.assertEqual(off["input_sha256"], on["input_sha256"])

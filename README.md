@@ -14,7 +14,7 @@ py -3.11 -m venv .venv
 
 The first installation requires internet access for Python packages. The shipped model runs on CPU locally. Open **Video analysis** in the sidebar. The default view shows the **saved run**. Select **Analyze footage** to reproduce it. In **Alerts and evidence**, inspect frames 157 and 169. In **Tracks and questions**, ask “How many vehicles entered?” or “Why was this alert raised?”. Download the annotated MP4 or JSON from the page. Confirming or dismissing an alert records a separate session-scoped review. The original decision remains auditable.
 
-For simulated replay, use Restart replay and Next frame or search VEH-001. Inspect F011 for both the guard suppression and the HIGH alert. MP4 preview is a separate lightweight decoder view.
+For simulated replay, use Show full patrol for timed playback, or Restart and Next frame or search VEH-001. Inspect F011 for both the guard suppression and the HIGH alert. Video Analysis includes the source player, sampled frames, draggable gate endpoints and keyboard coordinate entry. Open Advanced settings for the detector and policy controls.
 
 ## Reproduce the checks
 

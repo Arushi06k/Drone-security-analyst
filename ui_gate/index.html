@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><meta name="viewport" content="width=device-width,initial-scale=1"><style>
+*{box-sizing:border-box}body{margin:0;color:#eef2f5;font:14px system-ui}canvas{display:block;width:100%;max-height:290px;object-fit:contain;touch-action:none;cursor:crosshair}p{margin:5px;text-align:center}</style>
+<canvas aria-label="Drag gate endpoints A and B. Keyboard coordinate inputs are available below." id="gate"></canvas><p>Drag A and B onto the gatepost bases. The arrow points inside.</p><script>
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d');let args,pts,img=new Image(),drag=-1;
+function send(type,extra={}){parent.postMessage({isStreamlitMessage:true,type:'streamlit:'+type,...extra},'*')}
+function paint(){if(!img.naturalWidth)return;const w=Math.max(100,innerWidth),h=Math.min(290,w*img.naturalHeight/img.naturalWidth);
+canvas.style.width=w+'px';canvas.style.height=h+'px';canvas.width=w;canvas.height=h;
+const k=Math.min(w/img.naturalWidth,h/img.naturalHeight),iw=k*img.naturalWidth,ih=k*img.naturalHeight,x=(w-iw)/2;
+canvas.geom=[x,iw,ih];ctx.clearRect(0,0,w,h);ctx.drawImage(img,x,0,iw,ih);
+const [a,b,c,d]=[x+pts[0]*iw,pts[1]*ih,x+pts[2]*iw,pts[3]*ih];
+ctx.strokeStyle='#ffe267';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(a,b);ctx.lineTo(c,d);ctx.stroke();
+const m=(a+c)/2,n=(b+d)/2,len=Math.hypot(c-a,d-b)||1,u=-(d-b)/len*args.sign,v=(c-a)/len*args.sign;
+ctx.beginPath();ctx.moveTo(m,n);ctx.lineTo(m+u*26,n+v*26);ctx.lineTo(m+u*19-v*5,n+v*19+u*5);ctx.moveTo(m+u*26,n+v*26);ctx.lineTo(m+u*19+v*5,n+v*19-u*5);ctx.stroke();
+for(const [i,j,l] of [[a,b,'A'],[c,d,'B']]){ctx.beginPath();ctx.arc(i,j,11,0,2*Math.PI);ctx.fillStyle='#ffe267';ctx.fill();ctx.fillStyle='#10202d';ctx.textAlign='center';ctx.font='bold 13px sans-serif';ctx.fillText(l,i,j+4)}
+send('setFrameHeight',{height:h+32})}
+function point(e){const r=canvas.getBoundingClientRect(),[x,w,h]=canvas.geom;return [Math.max(0,Math.min(1,(e.clientX-r.left-x)/w)),Math.max(0,Math.min(1,(e.clientY-r.top)/h))]}
+canvas.onpointerdown=e=>{if(!canvas.geom)return;const [x,y]=point(e);drag=Math.hypot(x-pts[0],y-pts[1])<=Math.hypot(x-pts[2],y-pts[3])?0:2;canvas.setPointerCapture(e.pointerId)};
+canvas.onpointermove=e=>{if(drag<0)return;[pts[drag],pts[drag+1]]=point(e);paint()};
+canvas.onpointerup=e=>{if(drag<0)return;[pts[drag],pts[drag+1]]=point(e);drag=-1;paint();send('setComponentValue',{value:pts.map(x=>+x.toFixed(4)),dataType:'json'})};
+addEventListener('message',e=>{if(e.data.type!=='streamlit:render')return;args=e.data.args;pts=[...args.points];if(img.src!==args.image){img.onload=paint;img.src=args.image}else paint()});addEventListener('resize',()=>{if(args)paint()});send('componentReady',{apiVersion:1})
+</script></html>

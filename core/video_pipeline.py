@@ -21,7 +21,7 @@ from .vision_detector import Detector
 
 def analyze(data, directory, *, gate=Gate(), mode="warehouse", hz=6, confidence=.30,
             start=None, dwell=300, proximity=.07, model=None, association="bytetrack", zones_map=None, telemetry=None,
-            forbidden_direction=None, presence_watch=False):
+            forbidden_direction=None, presence_watch=False, on_progress=None):
     if not 0<len(data)<=64*1024**2 or not 1<=hz<=12 or not 0<confidence<=1:
         raise ValueError("Choose a nonempty MP4 up to 64 MiB and valid sampling settings.")
     if mode not in ("warehouse","perimeter") or dwell<=0 or not 0<proximity<=1:
@@ -39,6 +39,8 @@ def analyze(data, directory, *, gate=Gate(), mode="warehouse", hz=6, confidence=
         raise ValueError("Invalid tracking or direction setting.")
     engine=ContextEngine(folder/"analysis.sqlite",max_gap_seconds=1.5/hz,
                          policy=Policy(dwell_seconds=dwell))
+    if on_progress:
+        on_progress("Loading the detector and tracker…")
     detector=model or Detector()
     tracker=Tracks(gate,gap=max(.8,1.5/hz))
     associator=ByteAssociation(hz,confidence) if association=="bytetrack" else None
@@ -76,6 +78,8 @@ def analyze(data, directory, *, gate=Gate(), mode="warehouse", hz=6, confidence=
             if len(samples)>=3600:
                 raise ValueError("Select a lower sampling rate (3,600 analyzed-frame limit).")
             next_tick=int(sec*hz+1e-8)+1
+            if on_progress and len(samples) % hz == 0:
+                on_progress(f"Detecting and tracking · {sec:.1f} s into the clip")
             image=frame.to_image().convert("RGB")
             fid=f"{clip_id}-F{number:04}"
             then=time.perf_counter()
@@ -150,6 +154,8 @@ def analyze(data, directory, *, gate=Gate(), mode="warehouse", hz=6, confidence=
     # Export the sampled timeline with the same clip-relative timestamps shown in the UI.
     from fractions import Fraction
     from PIL import Image
+    if on_progress:
+        on_progress("Encoding annotated footage…")
     with av.open(str(folder/"annotated.mp4"),"w") as output:
         stream=output.add_stream("libx264",rate=hz)
         with Image.open(folder/(samples[0]["frame"]+"-overlay.jpg")) as first_img:
@@ -166,6 +172,8 @@ def analyze(data, directory, *, gate=Gate(), mode="warehouse", hz=6, confidence=
         for packet in stream.encode():
             output.mux(packet)
     from .video_event_index import build_index
+    if on_progress:
+        on_progress("Indexing events and saving evidence…")
     build_index(engine.db_path,report)
     (folder/"results.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
     return report

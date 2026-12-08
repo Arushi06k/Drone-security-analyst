@@ -6,10 +6,13 @@ date: "8 December 2026 | Integrated release"
 
 ## Final integrated video architecture · 8 December 2026
 
-The MP4 intake milestone above describes the earlier preview-only implementation. The final release adds a dedicated Video analysis page and the following modules.
+Warehouse Patrol exposes the simulated replay. Video Analysis combines preview, calibration, detector execution and evidence review for both bundled and uploaded footage. Both paths use the shared context and alert engines.
 
 | Module | Data and decision boundary |
 |---|---|
+| app.py and views/warehouse.py | Route the two pages and run timed patrol playback. The UI filters a cached deterministic replay by the current frame, including its evidence and analyst queries. |
+| views/video.py and ui_gate/index.html | Decode a timestamped preview once per clip in the session. Drag gate endpoints on the first source frame or enter coordinates by keyboard. Settings and source content determine which report is eligible for display. |
+| ui_common.py | Render consistent severity cards. Validate and pass JPEG bytes to Streamlit on reruns. Missing or corrupt evidence produces an operator-visible message. |
 | core/vision_detector.py | Original PyAV RGB frame → YOLOX-Tiny ONNX inference → class-filtered source-pixel boxes, confidences and dimensions through the enclosing sample record. |
 | core/video_tracks.py | Per-session ByteTrack association pools for people and vehicles; finite signed-line geometry; motion and missing-observation handling. A simple overlap matcher remains an experimental baseline. |
 | core/spatial.py | Validates normalized user polygons. Matches clip-relative sidecar samples by source, zone and backward-only one-second time tolerance. |

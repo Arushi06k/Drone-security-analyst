@@ -1,23 +1,14 @@
-# Python virtual environments
 .venv/
 venv/
-env/
-
-# Python cache
 __pycache__/
 *.py[cod]
 .pytest_cache/
-
-# Environment variables and secrets
+.mypy_cache/
+.ruff_cache/
+*.sqlite
+*.sqlite3
+*.db
 .env
-.env.*
 .streamlit/secrets.toml
-
-# Logs and temporary files
-*.log
-*.tmp
-
-# Editor and OS files
-.vscode/
 .DS_Store
 Thumbs.db
